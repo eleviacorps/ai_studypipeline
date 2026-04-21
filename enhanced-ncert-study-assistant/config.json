@@ -1,0 +1,30 @@
+{
+  "skill_name": "enhanced-ncert-study-assistant",
+  "version": "1.0.0",
+  "description": "Enhanced NCERT Board Study Assistant that generates comprehensive study materials including hundreds of questions, quizzes, and flashcards with extensive note-taking capabilities. All outputs are saved as files for Obsidian integration.",
+  "author": "Claude Code",
+  "settings": {
+    "output_directory": "outputs",
+    "default_subjects": ["Physics", "Chemistry", "Mathematics", "Biology", "English"],
+    "question_generation": {
+      "mcq_count": 150,
+      "short_answer_count": 50,
+      "long_answer_count": 30,
+      "numerical_count": 50,
+      "case_study_count": 20,
+      "assertion_reason_count": 15
+    },
+    "flashcard_generation": {
+      "definition_count": 75,
+      "formula_count": 75,
+      "concept_count": 75,
+      "example_count": 75
+    },
+    "file_formats": {
+      "markdown": true,
+      "csv": true,
+      "json": true,
+      "obsidian_ready": true
+    }
+  }
+}

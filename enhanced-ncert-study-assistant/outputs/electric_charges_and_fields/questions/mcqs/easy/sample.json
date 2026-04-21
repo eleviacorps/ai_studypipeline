@@ -1,0 +1,47 @@
+{
+  "chapter": "Electric Charges and Fields",
+  "subject": "Physics",
+  "questions": {
+    "mcq": [
+      {
+        "id": "mcq_1",
+        "question": "What causes the crackling sound when removing synthetic clothes?",
+        "options": [
+          "A) Static electricity discharge",
+          "B) Friction",
+          "C) Heat",
+          "D) Moisture"
+        ],
+        "answer": "A) Static electricity discharge",
+        "explanation": "The crackling sound is caused by static electricity discharge when the synthetic clothes are removed, causing a sudden movement of accumulated charges.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "mcq_2",
+        "question": "Who discovered that amber rubbed with wool attracts light objects?",
+        "options": [
+          "A) Isaac Newton",
+          "B) Thales of Miletus",
+          "C) Benjamin Franklin",
+          "D) Charles Coulomb"
+        ],
+        "answer": "B) Thales of Miletus",
+        "explanation": "Thales of Miletus discovered around 600 BC that amber rubbed with wool attracts light objects.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "mcq_3",
+        "question": "What is the unit of electric charge in SI system?",
+        "options": [
+          "A) Joule",
+          "B) Coulomb",
+          "C) Volt",
+          "D) Ampere"
+        ],
+        "answer": "B) Coulomb",
+        "explanation": "The SI unit of electric charge is Coulomb (C).",
+        "difficulty": "easy"
+      }
+    ]
+  }
+}

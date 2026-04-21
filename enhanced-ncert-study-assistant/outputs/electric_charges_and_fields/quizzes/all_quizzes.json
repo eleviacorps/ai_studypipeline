@@ -1,0 +1,26 @@
+{
+  "chapter": "Electric Charges and Fields",
+  "subject": "Physics",
+  "quizzes": {
+    "weekly": {
+      "quiz_type": "weekly",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "What is the SI unit of electric charge?",
+          "options": ["A) Joule", "B) Coulomb", "C) Volt", "D) Ampere"],
+          "answer": "B) Coulomb",
+          "explanation": "The SI unit of electric charge is Coulomb."
+        },
+        {
+          "id": "q2",
+          "question": "What happens when like charges interact?",
+          "options": ["A) They attract each other", "B) They repel each other", "C) They neutralize each other", "D) Nothing happens"],
+          "answer": "B) They repel each other",
+          "explanation": "Like charges repel each other according to the fundamental law of electrostatics."
+        }
+      ],
+      "time_limit": 30
+    }
+  }
+}

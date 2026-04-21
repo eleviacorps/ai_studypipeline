@@ -1,0 +1,26 @@
+{
+  "skill_name": "enhanced-ncert-study-assistant",
+  "evals": [
+    {
+      "id": 1,
+      "name": "physics-chapter-enhanced",
+      "prompt": "I have a PDF of Class 12 Physics Chapter 4 - Moving Charges and Magnetism. Can you generate comprehensive study materials with 300+ questions, 200+ flashcards, and detailed notes? I need everything - summary, formulas, important questions for board exams, and extensive practice materials. The file is called 'ncert_physics_ch4.pdf'",
+      "expected_output": "Complete enhanced study materials with 300+ questions (MCQs, short answer, long answer, numerical problems, case studies, assertion-reason), 200+ flashcards in multiple formats (definitions, formulas, concepts, examples), detailed structured notes with summary, all formulas, board-style questions, and all outputs saved as files in organized directory structure for Obsidian integration.",
+      "files": ["ncert_physics_ch4.pdf"]
+    },
+    {
+      "id": 2,
+      "name": "chemistry-comprehensive",
+      "prompt": "Here's my chemistry notes from today's lecture on d and f block elements (Class 12). The teacher explained electronic configuration, oxidation states, and some important reactions. Please convert this into comprehensive study materials with 250+ questions, 150+ flashcards, and detailed notes with all important points. [pasted lecture transcript]",
+      "expected_output": "Comprehensive study materials with 250+ questions covering all types, 150+ flashcards covering electronic configuration of d/f block, oxidation states, important reactions, trends, exceptions, memory tricks for series, detailed notes with all important reactions and trends, and all outputs saved as files in organized directory structure.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "maths-extensive-materials",
+      "prompt": "I need to study Integrals chapter from Class 12 Maths for my upcoming board exam. Can you generate comprehensive study materials with 400+ practice questions, 200+ flashcards, and detailed notes? I want extensive practice materials including all formulas, practice questions similar to board exam pattern, and detailed explanations.",
+      "expected_output": "Extensive study materials with 400+ questions (MCQs, short answer, long answer, numerical problems), 200+ flashcards with formulas and examples, detailed notes with all integration formulas with step-by-step methods, common traps, and board-style practice questions with solutions, all saved as files in organized directory structure.",
+      "files": []
+    }
+  ]
+}
